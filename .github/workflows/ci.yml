@@ -22,7 +22,7 @@ jobs:
       - run: npm test
       - run: npm run build -w tolmol-sdk
       - run: npm run build -w tolmol-web
-      - name: Required submission files
+      - name: Required project files
         run: |
           for f in LICENSE README.md arkiv/schema.md arkiv/friction.md arkiv/wallets.md; do
             test -s "$f" || { echo "missing or empty: $f"; exit 1; }
