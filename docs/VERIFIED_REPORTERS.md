@@ -66,7 +66,7 @@ so UIDAI could tell that a given resident **joined Tolmol**. It could **not** te
 carry only a Semaphore nullifier made from the phone's own secret, and the proof hides which member made it. Path 1
 (camp) does not have even this leak, which is why it is the recommended path and path 2 is opt-in with that warning.
 
-**Rules.** A join nullifier is a hash derived from a photo, which the hackathon rules forbid for real data. A Tolmol
+**Rules.** A join nullifier is a hash derived from a photo, which this prototype avoids for real data. A Tolmol
 build would therefore run path 2 **only in Anon Aadhaar's test mode, with UIDAI test QR codes** (synthetic), and a
 real deployment would need a legal review under the Aadhaar Act and the DPDP Act 2023 first. It proves an Aadhaar,
 not a ration card; with One Nation One Ration Card any card holder may use any shop, so "a unique resident of this

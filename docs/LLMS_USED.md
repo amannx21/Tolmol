@@ -1,7 +1,5 @@
 # LLMs used
 
-For Devfolio question 13.
-
 - **Claude (Anthropic), via Claude Code**, used as a coding agent throughout the build: reading the rules and
   Arkiv docs, running on-chain experiments, writing the SDK, web app, relayer, tests and documentation.
   The builder reviewed and directed the work.

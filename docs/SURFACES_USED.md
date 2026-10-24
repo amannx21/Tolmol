@@ -1,6 +1,6 @@
 # Arkiv surfaces used
 
-For Devfolio question 10. Only ticked if we actually used it; each line says where.
+Only ticked if we actually used it; each line says where.
 
 | Surface | Used? | Where / how |
 |---|---|---|

@@ -34,9 +34,9 @@ the change that would fix it. Severity is for an app like ours (many small write
 ### F1. AGENTS.md says to range-filter on `$createdAt`, but the SDK query builder rejects it
 
 - **Surface:** challenge AGENTS.md vs TypeScript SDK query builder.
-- **Versions:** `@arkiv-network/sdk` 0.8.1, viem 2.57.5, Node 24.11.0, Tiramisu (chain 7738577); AGENTS.md at commit `7eb4e1c` of `global-tour-stop-pre-devcon`.
+- **Versions:** `@arkiv-network/sdk` 0.8.1, viem 2.57.5, Node 24.11.0, Tiramisu (chain 7738577); Arkiv's AGENTS.md at commit `7eb4e1c`.
 - **Observed by:** source, docs, and a local SDK run on 2026-10-13. It throws before any request is sent: `InvalidPredicateError: "$createdAt" is returned in query results but carries no index, so it cannot be filtered on.`
-- **Expected:** AGENTS.md in `global-tour-stop-pre-devcon` (commit `7eb4e1c`) says
+- **Expected:** Arkiv's AGENTS.md (commit `7eb4e1c`) says
   "There is no server-side ordering ... sort on the client, or range-filter on `$createdAt`."
 - **Actual:** `node_modules/@arkiv-network/sdk/src/query/expression.ts` only allows
   `$key`, `$owner`, `$creator` and `$expiresAt` in predicates. `$createdAt` is listed as
@@ -54,7 +54,7 @@ the change that would fix it. Severity is for an app like ours (many small write
 - **Versions:** `@arkiv-network/sdk` 0.8.1, viem 2.57.5, Node 24.11.0, Tiramisu (chain 7738577); docs as read on 2026-10-13.
 - **Observed by:** docs, source, and chain on 2026-10-13 09:07 to 09:08 UTC (`scripts/test-events.mjs`).
 - **Expected:** AGENTS.md says `watchEntityEvents` "opens a real socket only with a
-  WebSocket transport and no `fromBlock`; over HTTP it silently polls". The rubric rewards
+  WebSocket transport and no `fromBlock`; over HTTP it silently polls". Arkiv's guidance recommends
   the WebSocket path. We expected the live-events page to show it.
 - **Actual:** every example on that page uses `transport: http()` and the page says the
   method "polls the chain for new events". `webSocket()` is never mentioned. The SDK source

@@ -1,6 +1,6 @@
 # Security
 
-Tolmol is a hackathon project on the **Arkiv Tiramisu testnet**. It handles no real money and, by design,
+Tolmol is a prototype on the **Arkiv Tiramisu testnet**. It handles no real money and, by design,
 no personal data. Please still report problems.
 
 ## Reporting a vulnerability

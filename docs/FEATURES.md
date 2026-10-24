@@ -228,7 +228,7 @@ Every feature below changes something the user sees. Permalinks to exact lines: 
 
 Each track's question, answered as: who is harmed today, and what changes from day one with Tolmol.
 
-**Best Indian Use Case (Why India?).** *Who:* PDS card holders (81.35 crore people, more than 5 lakh fair-price
+**Why India?** *Who:* PDS card holders (81.35 crore people, more than 5 lakh fair-price
 shops), parents of children on PM POSHAN school meals, and MGNREGA workers, plus the social-audit groups, local
 journalists, RTI filers and district officials who act for them. *Today:* each is owed a fixed amount at a known
 place, and the only record (ePoS slip, meal register, muster roll) is kept by the side they would complain about; a

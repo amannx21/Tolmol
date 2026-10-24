@@ -236,5 +236,4 @@ card, name or phone number.
 
 [MIT](LICENSE), for the code and docs. The photos and illustrations in the app are demo placeholders, credited in
 [`docs/PHOTO-CREDITS.md`](docs/PHOTO-CREDITS.md): two are free-licence photos (CC BY 2.0 and CC0), the rest belong to
-their owners and are not covered by MIT; a real deployment would use original or licensed images. Sources for every figure and rule: [`docs/SOURCES.md`](docs/SOURCES.md). Built 13 to 18 October 2026 for the Arkiv Global Tour Stop, with no
-earlier code ([`docs/BASELINE.md`](docs/BASELINE.md)).
+their owners and are not covered by MIT; a real deployment would use original or licensed images. Sources for every figure and rule: [`docs/SOURCES.md`](docs/SOURCES.md).

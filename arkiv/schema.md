@@ -624,7 +624,7 @@ is most likely to retaliate against.
 
 See `arkiv/wallets.md`. In short:
 - the registry wallet creates every `tolmol.shop`;
-- each device wallet creates its own reports and witnesses. Judges can list them by querying
+- each device wallet creates its own reports and witnesses. Anyone can list them by querying
   `type = "tolmol.report"` and reading `creator`;
 - the relayer wallet only sends small GLM top-ups. It never creates Tolmol entities.
 

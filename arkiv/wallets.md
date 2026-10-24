@@ -3,7 +3,7 @@
 Network: **Tiramisu testnet**, chain ID `7738577`.
 Explorer: https://tiramisu.explorer.arkiv.network
 
-These are throwaway test wallets generated on 2026-10-13 for this hackathon only.
+These are throwaway test wallets generated on 2026-10-13 for this testnet prototype only.
 Their private keys live only in a local, git-ignored `.env` file. They hold test GLM only.
 
 | Address | Role | Explorer |
